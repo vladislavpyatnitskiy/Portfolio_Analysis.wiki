@@ -15,3 +15,9 @@ Having created DataFrame with portfolio information, you will be finally able to
 https://github.com/vladislavpyatnitskiy/Portfolio_Analysis/blob/main/Scripts/Portfolio%20DataFrame%20Builder.R
 
 Now you have right peace which will allow to get all functionality of the repository.
+
+## DataFrame of returns
+
+Portfolio DataFrame contains values of securities prices, number and total values but not appropriate to calculate returns. Therefore, I have written script that calculates Portfolio Return: 
+
+https://github.com/vladislavpyatnitskiy/Portfolio_Analysis/blob/main/Scripts/Portfolio%20Returns%20Calculation.R
