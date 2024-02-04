@@ -1,0 +1,1 @@
+Visualisation of the Portfolio aspects is one of the most important. It helps to get useful insights when eyes are tired of numbers. Some brokers and apps use standard line, pie, bar plots and tree maps. However, they are not enough for full vision.
