@@ -1,6 +1,6 @@
 The most crucial part of working with Portfolio Information is DataFrame. This page is aimed to explain how to create specific type of DataFrame to work with all other script in this repository.
 
-## Creating DataFrame with Securities' information
+## Creating Nested List with Securities' information
 
 Before building Portfolio DataFrame, it is necessary to type info about current securities. Information should include ticker (name of the company on stock market), start date (buy date), end date (sell date) and number of securities. To do the following you need to create nested list with information. 
 
